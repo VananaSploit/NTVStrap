@@ -7,8 +7,8 @@
 **A custom bootstrapper for Roblox.**
 
 [![license](https://img.shields.io/badge/license-MIT-blue)](LICENSE)
-[![downloads](https://img.shields.io/github/downloads/OWNER/NTVStrap/total)](https://github.com/OWNER/NTVStrap/releases)
-[![release](https://img.shields.io/github/v/release/OWNER/NTVStrap)](https://github.com/OWNER/NTVStrap/releases/latest)
+[![downloads](https://img.shields.io/github/downloads/VananaSploit/NTVStrap/total)](https://github.com/VananaSploit/NTVStrap/releases)
+[![release](https://img.shields.io/github/v/release/OWNER/NTVStrap)](https://github.com/VananaSploit/NTVStrap/releases/latest)
 
 </div>
 
