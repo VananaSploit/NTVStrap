@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="DiscordAssets/ntvstrap.png" width="128" alt="NTVStrap">
+<img src="ntvstrap.png" width="128" alt="NTVStrap">
 
 # NTVStrap
 
