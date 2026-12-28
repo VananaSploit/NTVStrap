@@ -16,7 +16,7 @@ NTVStrap is a custom bootstrapper for Roblox, built on [Bloxstrap](https://bloxs
 launcher with one you control — multiple accounts, your own Discord presence, engine settings the official client
 doesn't expose, and a launcher that looks the way you want it to.
 
-If you run into a bug, please [open an issue](https://github.com/OWNER/NTVStrap/issues/new/choose).
+If you run into a bug, please [open an issue](https://github.com/VananaSploit/NTVStrap/issues/new/choose).
 
 > [!NOTE]
 > NTVStrap is an application for **Windows 10 and above**. For other operating systems, such as macOS and various
@@ -25,7 +25,7 @@ If you run into a bug, please [open an issue](https://github.com/OWNER/NTVStrap/
 
 ## Install
 
-Download `NTVStrap.exe` from the [latest release](https://github.com/OWNER/NTVStrap/releases/latest) and run it.
+Download `NTVStrap.exe` from the [latest release](https://github.com/VananaSploit/NTVStrap/releases/latest) and run it.
 
 That's the whole install. It is a **single 71 MB file** with the .NET runtime bundled inside it, so there is no
 framework to install first and nothing to unzip — copy it to any Windows 10 or 11 PC and double-click it. First
